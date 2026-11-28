@@ -1,0 +1,17 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+
+# Dependencies and builds (if you add a backend later)
+node_modules/
+dist/
+
+# Secrets – never commit these
+.env
+.env.*
+config.local.js
+*.pem
